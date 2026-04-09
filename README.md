@@ -1,2 +1,0 @@
-# sahibega
-bebas
